@@ -80,6 +80,13 @@ cBioPortal processes and standardizes data before distribution, reducing the amo
 
 ---
 
+## Dashboard
+Interactive dashboard visualizing key findings from this analysis, published on Tableau Public.
+
+[View Dashboard](https://public.tableau.com/views/TCGA-BRCAMutationAnalysis/TCGA-BRCADashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+---
+
 ## SQL Skills Demonstrated
 - SELECT, FROM, WHERE, GROUP BY, ORDER BY, LIMIT
 - Aggregate functions: COUNT, AVG
