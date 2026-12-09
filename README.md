@@ -21,6 +21,7 @@ SQL analysis of somatic mutation data from the TCGA Breast Invasive Carcinoma (B
 ---
 
 ## Repository Structure
+```
 tcga-brca-mutation-analysis/
   README.md
   data-cleaning/
@@ -32,6 +33,7 @@ tcga-brca-mutation-analysis/
     03_classify_mutations.sql
     04_genes_above_avg_mutation_count.sql
     05_top_5_genes_per_mutation_type.sql
+```
 
 ---
 
